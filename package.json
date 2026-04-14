@@ -1,0 +1,62 @@
+{
+  "name": "teenz-admin-panel",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "migrate:admin": "npx tsx scripts/migrate-admin.ts",
+    "seed:admin": "npx tsx scripts/seed-admin.ts",
+    "dev": "next dev",
+    "dev:memory": "node --max-old-space-size=4096 ./node_modules/.bin/next dev",
+    "build": "next build",
+    "build:memory": "node --max-old-space-size=4096 ./node_modules/.bin/next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "format": "prettier --write \"src/**/*.{js,ts,jsx,tsx,css,md}\"",
+    "typecheck": "tsc --noEmit",
+    "preinstall": "npx only-allow yarn"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.9.0",
+    "@supabase/supabase-js": "^2.89.0",
+    "@upstash/redis": "^1.37.0",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.45.1",
+    "jose": "^6.1.3",
+    "next": "15",
+    "postgres": "^3.4.7",
+    "puppeteer": "^24.40.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-i18next": "^17.0.2",
+    "react-hook-form": "^7.72.0",
+    "i18next": "^26.0.3",
+    "lucide-react": "^1.7.0",
+    "country-flag-icons": "^1.6.15",
+    "xlsx": "^0.18.5",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/node": "20.11.30",
+    "@types/react": "18.2.48",
+    "@types/react-dom": "18.2.18",
+    "@types/country-flag-icons": "^1.2.2",
+    "@types/sharp": "^0.32.0",
+    "@types/country-flag-icons": "^1.2.2",
+    "@types/xlsx": "^0.0.36",
+    "autoprefixer": "10.4.17",
+    "drizzle-kit": "^0.31.8",
+    "eslint": "^9.39.2",
+    "eslint-config-next": "^16.1.6",
+    "postcss": "8.4.33",
+    "tailwindcss": "3.4.1",
+    "typescript": "5.3.3",
+    "typescript-eslint": "^8.54.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}

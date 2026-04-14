@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ':*)",
+      "Bash(curl -s https://static.m.a-bly.com/_next/static/chunks/pages/goods/%5Bsno%5D-12bc1b5558f6dc3f.js -H 'User-Agent: Mozilla/5.0 \\(Linux; Android 13; Pixel 7\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0.0.0 Mobile Safari/537.36')",
+      "Bash(grep -n 'goods/\\\\${e}' /tmp/ably_app.js)",
+      "Bash(grep -oE '.{0,100}goods/\\\\$\\\\{e\\\\}.{0,100}' /tmp/ably_app.js)",
+      "Bash(grep -oE '.{0,80}goods/\\\\$\\\\{e\\\\}.{0,80}' /tmp/ably_app.js)",
+      "Bash(grep -oE '.{0,120}\\(goodsDetail|goodsOption|detail_html|goodsGuide\\).{0,120}' /tmp/ably_app.js)",
+      "Bash(grep -oE '.{0,200}\\(goods|detail_html_parts|options|sub_image\\).{0,200}' /tmp/ably_app.js)",
+      "Bash(grep -oE '`[^`]*goods[^`]*`' /tmp/ably_app.js)",
+      "Bash(grep -oE 'goods/\\\\$\\\\{[a-z]\\\\}/[a-z_]+|goods/\\\\$\\\\{[a-z]\\\\}[^`]*' /tmp/ably_app.js)",
+      "Bash(grep -oE '.{0,300}goodsDetail.{0,300}' /tmp/ably_app.js)",
+      "Bash(grep -oE '.{0,500}\\(detail_html_parts|goodsDetail|\"detail\"\\).{0,500}' /tmp/ably_goods_chunk.js)",
+      "Bash(grep -oE '.{0,200}detail_html_parts.{0,200}' /tmp/ably_app.js)",
+      "Bash(grep -oE '.{0,300}detail_html_parts.{0,300}' /tmp/ably_goods_chunk.js)",
+      "Bash(grep -oE 'var z=.{0,100}' /tmp/ably_goods_chunk.js)",
+      "Bash(python3)",
+      "Bash(grep -E \"Compil|error TS|'\\\\\\\\\\)'\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Dev\\Github\\teenz-corp\\admin-panel\\src\\app\\api\\markets\\[id]",
+      "c:\\Dev\\Github\\teenz-corp\\admin-panel\\src\\app\\admin\\markets\\[id]\\upload",
+      "c:\\Dev\\Github\\teenz-corp\\admin-panel\\src\\app\\admin\\beauty-markets"
+    ]
+  }
+}
